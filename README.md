@@ -75,6 +75,6 @@ Made by [jordanengrashes-ux](https://github.com/jordanengrashes-ux).
 
 ## License
 
-Copyright 2026 jordanengrashes-ux. All rights reserved. FAST CLIENT is free to download and use, but it is not open source, and the program may not be copied, changed or redistributed without permission.
+Copyright 2026 jordanengrashes-ux. All rights reserved. FAST CLIENT is free to download and use, but it is not open source, and the program may not be copied, changed or redistributed without permission. The full terms are in [LICENSE](LICENSE).
 
 FAST CLIENT is not an official Minecraft product and is not approved by or associated with Mojang or Microsoft. The launcher's user interface is made with [Slint](https://slint.dev).
